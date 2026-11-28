@@ -1,0 +1,20 @@
+{
+  "name": "compliancequickly",
+  "version": "1.0.0",
+  "description": "CMMC Level 1 Implementation Made Simple",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static site - no build needed'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "cmmc",
+    "compliance"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
